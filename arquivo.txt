@@ -3,3 +3,11 @@ ORIGEM DO VERSIONAMENTO
 O versionamento surgiu da necessidade de controlar alterações em documentos e códigos ao longo do tempo.
 
 Com o crescimento do desenvolvimento de software, tornou-se importante registrar mudanças, identificar autores e recuperar versões anteriores.
+
+DESENVOLVIMENTO
+
+Os primeiros sistemas de controle de versão permitiam armazenar diferentes versões de arquivos.
+
+Posteriormente surgiram ferramentas mais avançadas, como CVS, Subversion e Git.
+
+O Git foi criado por Linus Torvalds em 2005 para auxiliar no desenvolvimento do Linux.
