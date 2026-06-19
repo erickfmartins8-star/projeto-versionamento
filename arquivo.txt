@@ -1,0 +1,14 @@
+=====================================
+  A ORIGEM DO VERSIONAMENTO DE SOFTWARE
+=====================================
+
+Este documento apresenta um breve historico sobre a origem
+e evolucao dos sistemas de controle de versao (VCS).
+
+Branches deste projeto:
+  - main          : estrutura inicial
+  - introducao    : contexto historico
+  - desenvolvimento : ferramentas e evolucao
+  - conclusao     : impacto atual
+
+=====================================
