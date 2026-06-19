@@ -1,14 +1,5 @@
-=====================================
-  A ORIGEM DO VERSIONAMENTO DE SOFTWARE
-=====================================
+ORIGEM DO VERSIONAMENTO
 
-Este documento apresenta um breve historico sobre a origem
-e evolucao dos sistemas de controle de versao (VCS).
+O versionamento surgiu da necessidade de controlar alterações em documentos e códigos ao longo do tempo.
 
-Branches deste projeto:
-  - main          : estrutura inicial
-  - introducao    : contexto historico
-  - desenvolvimento : ferramentas e evolucao
-  - conclusao     : impacto atual
-
-=====================================
+Com o crescimento do desenvolvimento de software, tornou-se importante registrar mudanças, identificar autores e recuperar versões anteriores.
